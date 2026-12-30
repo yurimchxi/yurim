@@ -11,6 +11,7 @@ function App() {
         를 수정하면 화면에 바로 반영됩니다. 최유림
 
       </p>
+      <p className="text-slate-600">배화여자대학교</p>
       <button
         type="button"
         onClick={() => setCount((c) => c + 1)}
